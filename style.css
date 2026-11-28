@@ -310,32 +310,59 @@ footer .copyright {
 /* Responsive on mobile start */
 html,
 body {
+    width: 100%;
     max-width: 100%;
-    overflow-x: hidden;}
-
-
+    overflow-x: hidden;
+}
+.row, .col,
+.home-content, .content-text,
+.about-content, .contact-content,
+.map, .item, .details {
+    min-width: 0;
+    max-width: 100%;
+}
+img, iframe {
+    max-width: 100%;
+}
 @media (max-width: 600px) {
-    #header .navbar {
-        justify-content: center;
+    .container {
+        width: 100%;
+        padding: 0 16px;
+    }
+#header .navbar {
+        width: 100%;
+        height: auto;
         padding: 10px 12px;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
     }
 
 #header .navbar .logo {
     width: 140px;
+    max-width: 100%;
 }
 #header .navbar ul {
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 4px 10px;
+    gap: 6px 12px;
+    width: 100%;
 }
 #header .navbar ul li a {
     font-size: 13px;
-    margin: 0 4px;
+    margin: 0;
 }
 #home {
-    padding-top: 115px;
-
+    padding-top: 105px;
+    background-size: cover;
 }
-
+#home .home-content {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 24px 0 40px;
+        gap: 2rem;
+        text-align: center;
+}
 #home .home-content .content-text h3 {
     font-size: 18px;
 }
@@ -347,17 +374,33 @@ body {
 #home .home-content .content-text p {
     font-size: 15px;
 }
+#home .home-content img {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+}
 .heading h2 {
     font-size: 28px;
+}
+#about .row, #menu .row,
+#contact .row, #testimonials .row,
+#footer .footer-top .row {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+#about .row img {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
 }
 #menu .row .col .item {
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    padding: 18px 15px;
+    padding: 16px;
 }
 #menu .row .col .item img {
-    width: 65px;
+    width: 64px;
     margin-left: 0;
 }
 #menu .row .col .item .details {
@@ -371,26 +414,24 @@ body {
     width: 100%;
 }
 #testimonials .row {
-    grid-template-columns: 1fr;
-    margin-top: 4.5rem;
-    gap: 4.5rem;
+    margin-top: 4rem;
+    gap: 4rem;
 }
 #contact .row .contact-content {
-    padding: 1.5rem;
+    padding: 1.25rem;
 
 }
 #contact .map iframe {
     width: 100%;
-    max-width: 100%;
-    height: 260px;
+    height: 250px;
 
-}
-#footer .footer-top .row {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
 }
 #footer .footer-top .row .col h3 {
     margin: 0 0 10px 0;
+}
+#footer .footer-top .row .col p {
+    width: 100%;
+    max-width: 100%;
 }
 }
 /* Responsive on mobile ends */
