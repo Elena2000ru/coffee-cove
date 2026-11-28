@@ -300,11 +300,17 @@ a {
     color: #fff;
 
 }
-footer .copyright {
+#footer .copyright {
     background-color: var(--dark-gray);
     padding: 30px 0;
     text-align: center;
     color: #fff;
+}
+#footer .copyright p a {
+    color: #fff;
+}
+#footer .copyright p a:hover {
+    color: var(--light-brown);
 }
 /* footer end */
 /* Responsive on mobile start */
@@ -395,16 +401,18 @@ img, iframe {
 }
 #menu .row .col .item {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+    text-align: center;
     gap: 10px;
     padding: 16px;
 }
 #menu .row .col .item img {
     width: 64px;
-    margin-left: 0;
+    margin: 0 auto;
 }
 #menu .row .col .item .details {
     margin-left: 0;
+    text-align: center;
 }
 #menu .row .col .item .price {
     border-left: none;
@@ -412,6 +420,7 @@ img, iframe {
     padding: 10px 0 0;
     margin: 0;
     width: 100%;
+    text-align: center;
 }
 #testimonials .row {
     margin-top: 4rem;
